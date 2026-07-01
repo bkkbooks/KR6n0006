@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6n0006/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 決定藏論
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T30/T30n1584.xml
+    old_id: T30n1584
+hash: sha256:059f695b6db337337fd5b9c2bf67da370c06499c5b56237e3b3d2402b7ce5fad
