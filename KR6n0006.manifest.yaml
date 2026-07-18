@@ -44,7 +44,7 @@ assets:
   - {seq: 2, filename: KR6n0006_002.yaml, hash: 'sha256:1c9165167ba51c11711f79c17282aa7be6a693e4c5bae6cbe7953553ad8f5d2b'}
   - {seq: 3, filename: KR6n0006_003.yaml, hash: 'sha256:6b862fa1081d86c3098516818665402f75dd896037ccf819ad3a7cac0f71f42d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6n0006_000.markers.yaml, hash: 'sha256:ae7cd3aef58a72509d3fb88b74a3a0635f897b9de8b721ccb3875f37a5db449e'}
+  - {seq: 0, role: markers, filename: assets/KR6n0006_000.markers.yaml, hash: 'sha256:33badadc064724925cbb9ea1f66bc2fe466830ded1e3f6612990949e287df39f'}
   - {seq: 1, role: markers, filename: assets/KR6n0006_001.markers.yaml, hash: 'sha256:85376de5f52a98d87eba19f85f12beded1cdcd7f838c6b3233c782fbf3f9f7ef'}
   - {seq: 2, role: markers, filename: assets/KR6n0006_002.markers.yaml, hash: 'sha256:ec07f239fa5a76068f0ba5b3c8e30fcd179cbb707cbb1944a074126d7c0db5bd'}
   - {seq: 3, role: markers, filename: assets/KR6n0006_003.markers.yaml, hash: 'sha256:d1a8fc94cab1a82cf05dc6f42196407bc5b91aed1bda7c9b54b91830c405b05f'}
@@ -89,7 +89,7 @@ table_of_contents:
   label: 決定藏論卷下
   type: juan
   level: 1
-hash: sha256:76436b61daf96941b5a010395c39a5b30b058946ac94f1233c42dc2ef5695649
+hash: sha256:5dec2bb8276822dc2906249663c472e30664271f53f4d1b4fc236b9d5f8aadb0
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
